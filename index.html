@@ -85,21 +85,32 @@ header p {
 }
 
 .button {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     background: #38bdf8;
     color: #082f49;
-    padding: 12px 25px;
+    padding: 14px 24px;
     border-radius: 8px;
     text-decoration: none;
     font-weight: bold;
+    margin: 10px 6px;
+    min-width: 190px;
     transition: 0.3s;
 }
 
 .button:hover {
-    transform: translateY(-4px);
+    transform: translateY(-3px);
     background: #7dd3fc;
 }
-
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
 /* Sections */
 
 section {
@@ -266,11 +277,13 @@ footer {
         and building innovative digital solutions.
         Continuously learning and growing through practical projects.
     </p>
-
+	<div class="hero-buttons">
     <a href="#projects" class="button">Explore My Projects</a>
-	<a href="Sharon_Resume.pdf" class="button" download>
-	Download Resume
-	</a
+
+    <a href="Sharon_Resume.pdf" class="button" download>
+        Download Resume
+    </a>
+	</div>
 </header>
 
 <section id="about">
