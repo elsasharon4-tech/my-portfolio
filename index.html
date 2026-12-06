@@ -1,138 +1,391 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Sharon| Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        body {
-            background: #f0f4f8;
-            font-family: Arial, sans-serif;
-            margin: 0;
-            text-align: center;
-            scroll-behavior: smooth;
-        }
+<title>Sharon Elsa Biju | Developer Portfolio</title>
 
-        nav {
-            background: #0f172a;
-            padding: 18px;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-            font-weight: bold;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1a;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
 
-        header {
-            background: linear-gradient(135deg, #172554, #2563eb);
-            color: white;
-            padding: 70px 20px;
-        }
+/* Navigation */
 
-        section {
-            background: white;
-            margin: 30px auto;
-            padding: 30px;
-            width: 80%;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px #00000015;
-        }
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #0b1220;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #1e293b;
+}
 
-        h2 {
-            color: #2563eb;
-        }
+.logo {
+    color: #38bdf8;
+    font-size: 22px;
+    font-weight: bold;
+}
 
-        footer {
-            background: #0f172a;
-            color: white;
-            padding: 20px;
-        }
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
 
-        .button {
-            display: inline-block;
-            background: #2563eb;
-            color: white;
-            padding: 12px 22px;
-            text-decoration: none;
-            border-radius: 8px;
-			
-        }
-		.project {
-			background: #eff6ff;
-			margin: 20px;
-			padding: 20px;
-			border-radius: 10px;
-			border-left: 5px solid #2563eb;
-			transition: transform 0.3s;
-		}
+nav a:hover {
+    color: #38bdf8;
+}
 
-		.project:hover {
-			transform: translateY(-5px);
-		}
-    </style>
+/* Hero */
+
+header {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: radial-gradient(circle at top, #172554, #080d1a 70%);
+}
+
+header h1 {
+    font-size: clamp(32px, 6vw, 58px);
+    margin-bottom: 15px;
+}
+
+header h1 span {
+    color: #38bdf8;
+}
+
+header h3 {
+    color: #94a3b8;
+    margin-bottom: 15px;
+}
+
+header p {
+    max-width: 600px;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #38bdf8;
+    color: #082f49;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+    background: #7dd3fc;
+}
+
+/* Sections */
+
+section {
+    width: 85%;
+    max-width: 1100px;
+    margin: 70px auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.section-title span {
+    color: #38bdf8;
+}
+
+.card {
+    background: #111827;
+    border: 1px solid #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-4px);
+}
+
+/* Skills */
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.skill {
+    background: #172554;
+    color: #7dd3fc;
+    padding: 8px 16px;
+    border-radius: 25px;
+    border: 1px solid #1e40af;
+    font-size: 14px;
+}
+
+/* Project */
+
+.project {
+    background: #111827;
+    border: 1px solid #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.project h3 {
+    color: #38bdf8;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.project h4 {
+    color: #7dd3fc;
+    margin-top: 22px;
+    margin-bottom: 8px;
+}
+
+.project p {
+    color: #cbd5e1;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.project-tech span {
+    background: #1e293b;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+/* Contact */
+
+.contact {
+    text-align: center;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+/* Footer */
+
+footer {
+    background: #0b1220;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    border-top: 1px solid #1e293b;
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    section {
+        width: 92%;
+        margin: 45px auto;
+    }
+
+    .card, .project {
+        padding: 20px;
+    }
+}
+</style>
 </head>
 
 <body>
 
 <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
+    <div class="logo">Sharon.dev</div>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
 </nav>
 
 <header>
-    <h1>Hi, I'm Sharon Elsa Biju</h1>
-    <h3>Integrated MCA Student | Aspiring Software Developer</h3>
-    <p>Building my skills, one project at a time.</p>
+    <h3>INTEGRATED MCA STUDENT</h3>
+
+    <h1>Hi, I'm <span>Sharon Elsa Biju</span></h1>
+
+    <h3>Aspiring Software Developer</h3>
+
+    <p>
+        Passionate about software development, blockchain technologies,
+        and building innovative digital solutions.
+        Continuously learning and growing through practical projects.
+    </p>
+
     <a href="#projects" class="button">Explore My Projects</a>
 </header>
 
 <section id="about">
-    <h2>About Me</h2>
-    <p>I am an Integrated MCA student passionate about software development and technology.</p>
+    <h2 class="section-title">About <span>Me</span></h2>
+
+    <div class="card">
+        <p>
+            I am currently pursuing Integrated MCA and passionate about
+            software development and emerging technologies.
+            I enjoy exploring new technologies, solving problems,
+            and developing practical applications that combine
+            creativity with technical knowledge.
+        </p>
+    </div>
 </section>
 
 <section id="skills">
-    <h2>Technical Skills</h2>
-    <p>Java | Python | SQL | C | C++ | HTML | CSS</p>
+    <h2 class="section-title">Technical <span>Skills</span></h2>
+
+    <div class="card">
+        <div class="skills">
+            <span class="skill">Java</span>
+            <span class="skill">Python</span>
+            <span class="skill">SQL</span>
+            <span class="skill">C</span>
+            <span class="skill">C++</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Solidity</span>
+            <span class="skill">React</span>
+            <span class="skill">TypeScript</span>
+            <span class="skill">PostgreSQL</span>
+            <span class="skill">IPFS</span>
+        </div>
+    </div>
 </section>
 
 <section id="projects">
-    <h2>My Projects</h2>
+    <h2 class="section-title">Featured <span>Project</span></h2>
 
-<div class="project">
-    <h3>Decentralized AI Market Model</h3>
-    <p>A decentralized marketplace project integrating blockchain,
-    encryption, authentication, and decentralized storage.</p>
+    <div class="project">
 
-    <h4>Blockchain</h4>
-    <p>Solidity, Foundry, Base Sepolia, OpenZeppelin,
-    ERC-721, ERC-2981</p>
+        <h3>Decentralized AI Market Model</h3>
 
-    <h4>Frontend</h4>
-    <p>React 18, TypeScript, Vite, wagmi, viem,
-    RainbowKit, Tailwind CSS</p>
+        <p>
+            A decentralized marketplace integrating blockchain,
+            encryption, authentication, decentralized storage,
+            and backend services.
+        </p>
 
-    <h4>Encryption & Authentication</h4>
-    <p>Lit Protocol, Web Crypto API, AES-256-GCM,
-    SIWE, JWT</p>
+        <h4>Blockchain</h4>
+        <div class="project-tech">
+            <span>Solidity ^0.8.24</span>
+            <span>Foundry</span>
+            <span>Base Sepolia L2</span>
+            <span>OpenZeppelin v5</span>
+            <span>ERC-721</span>
+            <span>ERC-2981</span>
+        </div>
 
-    <h4>Backend & Data</h4>
-    <p>Fastify, Prisma, PostgreSQL, Railway, Zod</p>
+        <h4>Frontend</h4>
+        <div class="project-tech">
+            <span>React 18</span>
+            <span>TypeScript 5</span>
+            <span>Vite 5</span>
+            <span>wagmi v2</span>
+            <span>viem v2</span>
+            <span>RainbowKit</span>
+            <span>Tailwind CSS</span>
+        </div>
 
-    <h4>Indexing & Storage</h4>
-    <p>The Graph, IPFS, Pinata, GraphQL, Vercel CDN</p>
-</div>
+        <h4>Encryption & Authentication</h4>
+        <div class="project-tech">
+            <span>Lit Protocol v8</span>
+            <span>Web Crypto API</span>
+            <span>AES-256-GCM</span>
+            <span>SIWE</span>
+            <span>JWT</span>
+        </div>
+
+        <h4>Backend & Data</h4>
+        <div class="project-tech">
+            <span>Fastify 4</span>
+            <span>Prisma 5</span>
+            <span>PostgreSQL 15</span>
+            <span>Railway</span>
+            <span>Zod</span>
+        </div>
+
+        <h4>Indexing & Storage</h4>
+        <div class="project-tech">
+            <span>The Graph</span>
+            <span>IPFS</span>
+            <span>Pinata</span>
+            <span>GraphQL</span>
+            <span>Vercel CDN</span>
+        </div>
+
+    </div>
 </section>
+
 <section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: elsasharon4@gmail.com.com</p>
+    <h2 class="section-title">Contact <span>Me</span></h2>
+
+    <div class="card contact">
+        <p>Interested in connecting or discussing opportunities?</p>
+
+        <p>
+            Email:
+            <a href="mailto:elsasharon4@gmail.com">
+                elsasharon4@gmail.com
+            </a>
+        </p>
+    </div>
 </section>
 
 <footer>
-    <p>© 2026 Sharon Elsa Biju  | Portfolio</p>
+    <p>© 2026 Sharon Elsa Biju | Developer Portfolio</p>
 </footer>
 
 </body>
